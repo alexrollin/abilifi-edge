@@ -1,0 +1,11 @@
+{
+  "name": "abilifi-edge",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-01-01",
+  "workers_dev": true,
+  // D1 declared WITHOUT a database_id → the "Deploy to Cloudflare" button provisions a fresh
+  // one on the deployer's account. Tables self-create on first request (ensureSchema).
+  "d1_databases": [
+    { "binding": "DB", "database_name": "abilifi-edge-runs" }
+  ]
+}

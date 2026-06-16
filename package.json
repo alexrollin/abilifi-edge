@@ -1,0 +1,9 @@
+{
+  "name": "abilifi-edge",
+  "version": "0.1.0",
+  "private": false,
+  "description": "abilifi edge worker — one-click deploy to your own Cloudflare. Runs frags, bills through the gateway.",
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}
